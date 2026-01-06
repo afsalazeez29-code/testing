@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Travel Website</title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <h1>Our Locations</h1>
+    <h2><%= message%></h2>
+    <ol>
+      <% places.forEach(function(location){ %>
+        <% if(location.isPopular) {%>
+          <li><%= location.name %>, <%= location.country %>  It is a popular place</li>
+        <% } else {%>
+          <li><%= location.name %>, <%= location.country %></li>
+        <% } %>
+      <% }); %>
+    </ol>
+    <script>window.alert(" Welcome to our Travels")</script>
+  </body>
+</html>
